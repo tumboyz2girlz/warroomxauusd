@@ -1,0 +1,12 @@
+streamlit
+pandas
+pandas-ta-classic
+plotly
+requests
+textblob
+deep_translator
+feedparser
+streamlit-autorefresh
+pyarrow
+multitasking
+kaleido==0.1.0.post1
